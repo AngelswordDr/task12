@@ -1,0 +1,26 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; }
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+
+nav { background: rgba(255,255,255,0.95); padding: 1rem; border-radius: 10px; margin-bottom: 20px; }
+.nav-links { display: flex; list-style: none; gap: 2rem; justify-content: center; }
+.nav-links a { color: #2c3e50; text-decoration: none; font-weight: bold; padding: 0.5rem 1rem; border-radius: 5px; transition: all 0.3s; }
+.nav-links a:hover { background: #3498db; color: white; }
+
+.page { background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+
+.welcome-banner { background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%); color: white; padding: 2rem; border-radius: 15px; text-align: center; margin-bottom: 2rem; }
+
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 2rem 0; }
+.service-card { background: #f8f9fa; padding: 1.5rem; border-radius: 10px; border-left: 4px solid #3498db; }
+.service-card h3 { color: #2c3e50; margin-bottom: 1rem; }
+
+.discount-timer { background: #ffeaa7; padding: 1rem; border-radius: 10px; text-align: center; margin: 1rem 0; font-size: 1.2rem; }
+
+.birthday-alert { background: #fd79a8; color: white; padding: 1rem; border-radius: 10px; text-align: center; margin: 1rem 0; }
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 2rem 0; }
+.gallery img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; }
+
+.btn { background: #3498db; color: white; padding: 0.75rem 1.5rem; border: none; border-radius: 5px; text-decoration: none; display: inline-block; margin: 0.5rem; }
+.btn:hover { background: #2980b9; }

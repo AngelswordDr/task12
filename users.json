@@ -1,0 +1,12 @@
+{
+    "Alex": {
+        "password": "$2y$10$qDFAFwpY1VFFcX9WHkIpPejvRs6AtLEQ\/ymZL4WZpNwA\/XFIc3IMy",
+        "birthday": null,
+        "created_at": "2025-08-30 16:35:53"
+    },
+    "\u0414\u043e\u043d": {
+        "password": "$2y$10$xhpVWDZfyxOJys9.uR6etuQ63GwfVQHLWQGsAFglywNeLHkh7x6nu",
+        "birthday": "2000-08-30",
+        "created_at": "2025-08-30 16:43:06"
+    }
+}
